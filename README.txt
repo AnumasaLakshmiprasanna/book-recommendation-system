@@ -1,0 +1,1 @@
+Edit includes/db.php with your DB credentials. Import database/book_recommendation.sql into your MySQL (phpMyAdmin). Use register to create users or insert a demo user with password_hash in PHP.

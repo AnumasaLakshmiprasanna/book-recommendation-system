@@ -1,0 +1,11 @@
+body {
+  background-color: #f8f9fa;
+  font-family: 'Poppins', sans-serif;
+}
+.hero-card {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: white;
+  padding: 60px 30px;
+  border-radius: 15px;
+  text-align: center;
+}
